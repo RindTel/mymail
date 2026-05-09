@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg0: #0a0a0a;
+  --bg1: #0f0f0f;
+  --bg2: #161616;
+  --bg3: #1e1e1e;
+  --border: #1f1f1f;
+  --border2: #2a2a2a;
+  --text1: #e8e8e8;
+  --text2: #888;
+  --text3: #444;
+  --blue: #4a8fd4;
+  --blue-bg: #0d1e30;
+  --blue-bg2: #122540;
+  --accent: #5a9de0;
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg0);
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text1);
+  -webkit-font-smoothing: antialiased;
+}
+
+input, textarea, button { font-family: inherit; }
+
+::-webkit-scrollbar { width: 0; }
